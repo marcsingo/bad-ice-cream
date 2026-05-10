@@ -1,0 +1,56 @@
+SIZE 12
+SCORE 550
+PLAYER 4 3
+PLAYER 4 4
+
+ENEMY
+E_BLUE 2 2
+E_BLUE 11 2
+E_BLUE 2 11
+E_BLUE 11 11
+END
+
+MAP
+IIIIIIIIIIII
+I..........I
+I.I.I..I.I.I
+I..........I
+I.I......I.I
+I..........I
+I..........I
+I.I......I.I
+I..........I
+I.I.I..I.I.I
+I..........I
+IIIIIIIIIIII
+END
+
+FRUIT 2
+BANANA
+IIIIIIIIIIII
+I..........I
+I.I.IXXI.I.I
+I.X......X.I
+IXIX....XIXI
+I.X......X.I
+I.X......X.I
+IXIX....XIXI
+I.X......X.I
+IXIXIXXIXIXI
+I..X.....X.I
+IIIIIIIIIIII
+END
+GRAPE
+IIIIIIIIIIII
+I..X.XX.X..I
+I.I.I..I.I.I
+IX........XI
+I.I......I.I
+IX........XI
+IX........XI
+I.I......I.I
+IX........XI
+I.I.I..I.I.I
+I..X.XX.X..I
+IIIIIIIIIIII
+END

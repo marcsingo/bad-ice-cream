@@ -1,0 +1,701 @@
+# depslib dependency file v1.0
+1700857438 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\window.c
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<SDL_ttf.h>
+	"window.h"
+
+1732581361 c:\program files\codeblocks\mingw\include\sdl2\sdl.h
+	"SDL_main.h"
+	"SDL_stdinc.h"
+	"SDL_assert.h"
+	"SDL_atomic.h"
+	"SDL_audio.h"
+	"SDL_clipboard.h"
+	"SDL_cpuinfo.h"
+	"SDL_endian.h"
+	"SDL_error.h"
+	"SDL_events.h"
+	"SDL_filesystem.h"
+	"SDL_gamecontroller.h"
+	"SDL_haptic.h"
+	"SDL_hints.h"
+	"SDL_joystick.h"
+	"SDL_loadso.h"
+	"SDL_log.h"
+	"SDL_messagebox.h"
+	"SDL_metal.h"
+	"SDL_mutex.h"
+	"SDL_power.h"
+	"SDL_render.h"
+	"SDL_rwops.h"
+	"SDL_sensor.h"
+	"SDL_shape.h"
+	"SDL_system.h"
+	"SDL_thread.h"
+	"SDL_timer.h"
+	"SDL_version.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_main.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_stdinc.h
+	"SDL_config.h"
+	<sys/types.h>
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	<stdarg.h>
+	<stdlib.h>
+	<malloc.h>
+	<stddef.h>
+	<stdarg.h>
+	<memory.h>
+	<string.h>
+	<strings.h>
+	<wchar.h>
+	<inttypes.h>
+	<stdint.h>
+	<ctype.h>
+	<math.h>
+	<float.h>
+	<alloca.h>
+	<malloc.h>
+	<malloc.h>
+	<malloc.h>
+	<stdlib.h>
+	<sal.h>
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_config.h
+	"SDL_platform.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_platform.h
+	"AvailabilityMacros.h"
+	"TargetConditionals.h"
+	<winapifamily.h>
+	"begin_code.h"
+	"close_code.h"
+
+1732581361 c:\program files\codeblocks\mingw\include\sdl2\begin_code.h
+
+1732581361 c:\program files\codeblocks\mingw\include\sdl2\close_code.h
+
+1732581361 c:\program files\codeblocks\mingw\include\sdl2\sdl_assert.h
+	"SDL_config.h"
+	"begin_code.h"
+	<signal.h>
+	"close_code.h"
+
+1732581361 c:\program files\codeblocks\mingw\include\sdl2\sdl_atomic.h
+	"SDL_stdinc.h"
+	"SDL_platform.h"
+	"begin_code.h"
+	<sys/cpuinline.h>
+	<mbarrier.h>
+	"close_code.h"
+
+1732581361 c:\program files\codeblocks\mingw\include\sdl2\sdl_audio.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_endian.h"
+	"SDL_mutex.h"
+	"SDL_thread.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_error.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_endian.h
+	"SDL_stdinc.h"
+	<endian.h>
+	<endian.h>
+	"begin_code.h"
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_mutex.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581364 c:\program files\codeblocks\mingw\include\sdl2\sdl_thread.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_atomic.h"
+	"SDL_mutex.h"
+	"begin_code.h"
+	<process.h>
+	<process.h>
+	<stdlib.h>
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_rwops.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_clipboard.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_cpuinfo.h
+	"SDL_stdinc.h"
+	<intrin.h>
+	<intrin.h>
+	<altivec.h>
+	<arm_neon.h>
+	<armintr.h>
+	<arm_neon.h>
+	<arm64intr.h>
+	<arm64_neon.h>
+	<mm3dnow.h>
+	<immintrin.h>
+	<mmintrin.h>
+	<xmmintrin.h>
+	<emmintrin.h>
+	<pmmintrin.h>
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_events.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_keyboard.h"
+	"SDL_mouse.h"
+	"SDL_joystick.h"
+	"SDL_gamecontroller.h"
+	"SDL_quit.h"
+	"SDL_gesture.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581364 c:\program files\codeblocks\mingw\include\sdl2\sdl_video.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_pixels.h
+	"SDL_stdinc.h"
+	"SDL_endian.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_rect.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_pixels.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581364 c:\program files\codeblocks\mingw\include\sdl2\sdl_surface.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_blendmode.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_blendmode.h
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_keyboard.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_keycode.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_keycode.h
+	"SDL_stdinc.h"
+	"SDL_scancode.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_scancode.h
+	"SDL_stdinc.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_mouse.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_joystick.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_gamecontroller.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_rwops.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_quit.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_gesture.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581364 c:\program files\codeblocks\mingw\include\sdl2\sdl_touch.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_filesystem.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_haptic.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_hints.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_loadso.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_log.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_messagebox.h
+	"SDL_stdinc.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_metal.h
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_power.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_render.h
+	"SDL_stdinc.h"
+	"SDL_rect.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_sensor.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581363 c:\program files\codeblocks\mingw\include\sdl2\sdl_shape.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581364 c:\program files\codeblocks\mingw\include\sdl2\sdl_system.h
+	"SDL_stdinc.h"
+	"SDL_keyboard.h"
+	"SDL_render.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581364 c:\program files\codeblocks\mingw\include\sdl2\sdl_timer.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581364 c:\program files\codeblocks\mingw\include\sdl2\sdl_version.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1732581361 c:\program files\codeblocks\mingw\include\sdl2\sdl2_gfxprimitives.h
+	<math.h>
+	"SDL.h"
+
+1700705063 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\window.h
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+
+1702928498 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\main.c
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<stdbool.h>
+	"window.h"
+	"functions.h"
+	"images.h"
+	"map.h"
+	"objects.h"
+	"entity.h"
+	"scenes.h"
+	<time.h>
+
+1700686776 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\functions.c
+	"functions.h"
+	<math.h>
+
+1700961948 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\functions.h
+	<stdbool.h>
+	<string.h>
+
+1699818094 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\debugmalloc.h
+	<stdbool.h>
+	<stddef.h>
+	<stdlib.h>
+	<stdio.h>
+	<ctype.h>
+	<string.h>
+	<stdarg.h>
+	<process.h>
+	<unistd.h>
+
+1700959024 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\map.h
+	<stdlib.h>
+	<stdbool.h>
+	"functions.h"
+
+1699887917 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\objects.h
+	<stdlib.h>
+	<stdbool.h>
+	"functions.h"
+	"map.h"
+
+1698522734 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\players.h
+	<stdbool.h>
+	"objects.h"
+	"map.h"
+
+1698522734 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\enemy.h
+	"functions.h"
+	<stdbool.h>
+	"objects.h"
+
+1700961384 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\map.c
+	"map.h"
+	"functions.h"
+	<string.h>
+	<stdio.h>
+	<math.h>
+	"window.h"
+	"objects.h"
+	"entity.h"
+	"debugmalloc.h"
+	"scenes.h"
+	"images.h"
+
+1699906472 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\objects.c
+	"objects.h"
+	"map.h"
+	<stdio.h>
+	"debugmalloc.h"
+
+1700961384 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\entity.h
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<stdbool.h>
+	"functions.h"
+	"map.h"
+
+1700961384 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\entity.c
+	<SDL.h>
+	<SDL2_gfxprimitives.h>
+	<stdbool.h>
+	<stdio.h>
+	"entity.h"
+	"map.h"
+	"window.h"
+	"objects.h"
+	"images.h"
+	<time.h>
+	"debugmalloc.h"
+
+1700961945 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\scenes.h
+	"SDL.h"
+	"SDL2_gfxPrimitives.h"
+	"map.h"
+	"interface.h"
+
+1700973673 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\scenes.c
+	"scenes.h"
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<SDL_image.h>
+	"window.h"
+	"map.h"
+	"objects.h"
+	"entity.h"
+	"functions.h"
+	"interface.h"
+	<stdbool.h>
+	<stdio.h>
+	<dirent.h>
+	"images.h"
+	"debugmalloc.h"
+	<string.h>
+
+1700961946 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\interface.h
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	"functions.h"
+	<stdbool.h>
+
+1700961384 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\interface.c
+	"interface.h"
+	<stdio.h>
+	"window.h"
+	<stdbool.h>
+	<string.h>
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<SDL_image.h>
+	<SDL_ttf.h>
+	"images.h"
+
+1732581364 c:\program files\codeblocks\mingw\include\sdl2\sdl_ttf.h
+	"SDL.h"
+	"begin_code.h"
+	"close_code.h"
+
+1699975614 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\utvonal.h
+	"map.h"
+	"functions.h"
+
+1699975614 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\utvonal.c
+	"utvonal.h"
+	"map.h"
+	"functions.h"
+	"entity.c"
+
+1699975635 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\entity.c
+	<SDL.h>
+	<SDL2_gfxprimitives.h>
+	<stdbool.h>
+	<stdio.h>
+	"entity.h"
+	"map.h"
+	"window.h"
+	"objects.h"
+	"debugmalloc.h"
+
+1732581362 c:\program files\codeblocks\mingw\include\sdl2\sdl_image.h
+	"SDL.h"
+	"SDL_version.h"
+	"begin_code.h"
+	"close_code.h"
+
+1701891940 source:c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\images.c
+	"images.h"
+	<SDL.h>
+	<SDL_image.h>
+	"window.h"
+	<string.h>
+	<dirent.h>
+	<stdio.h>
+	"debugmalloc.h"
+
+1700961947 c:\users\marcs\onedrive\dokumentumok\egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\images.h
+	<SDL.h>
+
+1700961384 source:c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\entity.c
+	<SDL.h>
+	<SDL2_gfxprimitives.h>
+	<stdbool.h>
+	<stdio.h>
+	"entity.h"
+	"map.h"
+	"window.h"
+	"objects.h"
+	"images.h"
+	<time.h>
+	"debugmalloc.h"
+
+1700961384 c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\entity.h
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<stdbool.h>
+	"functions.h"
+	"map.h"
+
+1700961948 c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\functions.h
+	<stdbool.h>
+	<string.h>
+
+1700959024 c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\map.h
+	<stdlib.h>
+	<stdbool.h>
+	"functions.h"
+
+1700705063 c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\window.h
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+
+1699887917 c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\objects.h
+	<stdlib.h>
+	<stdbool.h>
+	"functions.h"
+	"map.h"
+
+1700961947 c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\images.h
+	<SDL.h>
+
+1699818094 c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\debugmalloc.h
+	<stdbool.h>
+	<stddef.h>
+	<stdlib.h>
+	<stdio.h>
+	<ctype.h>
+	<string.h>
+	<stdarg.h>
+	<process.h>
+	<unistd.h>
+
+1700686776 source:c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\functions.c
+	"functions.h"
+	<math.h>
+
+1701891940 source:c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\images.c
+	"images.h"
+	<SDL.h>
+	<SDL_image.h>
+	"window.h"
+	<string.h>
+	<dirent.h>
+	<stdio.h>
+	"debugmalloc.h"
+
+1733331479 source:c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\interface.c
+	"interface.h"
+	<stdio.h>
+	"window.h"
+	<stdbool.h>
+	<string.h>
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<SDL_image.h>
+	<SDL_ttf.h>
+	"images.h"
+
+1700961946 c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\interface.h
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	"functions.h"
+	<stdbool.h>
+
+1733315679 source:c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\main.c
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<math.h>
+	<stdlib.h>
+	<stdio.h>
+	<stdbool.h>
+	"window.h"
+	"functions.h"
+	"images.h"
+	"map.h"
+	"objects.h"
+	"entity.h"
+	"scenes.h"
+	<time.h>
+
+1700961945 c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\scenes.h
+	"SDL.h"
+	"SDL2_gfxPrimitives.h"
+	"map.h"
+	"interface.h"
+
+1700961384 source:c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\map.c
+	"map.h"
+	"functions.h"
+	<string.h>
+	<stdio.h>
+	<math.h>
+	"window.h"
+	"objects.h"
+	"entity.h"
+	"debugmalloc.h"
+	"scenes.h"
+	"images.h"
+
+1699906472 source:c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\objects.c
+	"objects.h"
+	"map.h"
+	<stdio.h>
+	"debugmalloc.h"
+
+1759316845 source:c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\scenes.c
+	"scenes.h"
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<SDL_image.h>
+	"window.h"
+	"map.h"
+	"objects.h"
+	"entity.h"
+	"functions.h"
+	"interface.h"
+	<stdbool.h>
+	<stdio.h>
+	<dirent.h>
+	"images.h"
+	"debugmalloc.h"
+	<string.h>
+
+1700857438 source:c:\users\marcs\onedrive\dokumentumok\1 egyetem\1. félév\programozás alapjai 1\nhz\bad ice cream 4\window.c
+	<SDL.h>
+	<SDL2_gfxPrimitives.h>
+	<SDL_ttf.h>
+	"window.h"
+

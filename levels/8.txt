@@ -1,0 +1,49 @@
+SIZE 10
+SCORE 900
+PLAYER 5 5
+PLAYER 5 6
+
+ENEMY
+E_BLUE 1 1
+E_BLUE 10 1
+E_GREEN 5 1
+END
+
+MAP
+..........
+.I.I..I.I.
+.MMMMMMMM.
+.MMMMMMMM.
+.I.I..I.I.
+.I.I..I.I.
+.MMMMMMMM.
+.MMMMMMMM.
+.I.I..I.I.
+..........
+END
+
+FRUIT 2
+BANANA
+....XX....
+.I.I..I.I.
+.MMMMMMMM.
+.MMMMMMMM.
+.IXI..IXI.
+.IXI..IXI.
+.MMMMMMMM.
+.MMMMMMMM.
+.I.I..I.I.
+..........
+END
+GRAPE
+....XX....
+.I.I..I.I.
+.MMMMMMMM.
+.MMMMMMMM.
+XI.I..I.IX
+XI.I..I.IX
+.MMMMMMMM.
+.MMMMMMMM.
+.I.I..I.I.
+....XX....
+END

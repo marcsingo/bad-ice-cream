@@ -1,0 +1,48 @@
+SIZE 10
+SCORE 1000
+PLAYER 1 10
+PLAYER 10 10
+
+ENEMY
+E_BLUE 2 2
+E_BLUE 9 2
+E_YELLOW 5 2
+END
+
+MAP
+..........
+..........
+I.II.III.I
+I.II..II.I
+I.III.II.I
+I.II..II.I
+I.II.III.I
+I.II..II.I
+I.III.II.I
+..........
+END
+
+FRUIT 2
+BANANA
+X.X.X.X.X.
+.X.X.X.X.X
+I.II.III.I
+I.II..II.I
+I.III.II.I
+I.II..II.I
+I.II.III.I
+I.II..II.I
+I.III.II.I
+..........
+END
+ORANGE
+.X.X.X.X.X
+X.X.X.X.X.
+I.II.III.I
+I.II..II.I
+I.III.II.I
+I.II..II.I
+I.II.III.I
+I.II..II.I
+I.III.II.I
+..........

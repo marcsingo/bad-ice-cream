@@ -1,0 +1,2 @@
+debugmalloc: malloc @ C:\Users\marcs\OneDrive\Dokumentumok\Egyetem\1. félév\Programozás alapjai 1\NHZ\Bad Ice Cream 4\map.c:19: a blokk merete tul nagy, 20 bajt; debugmalloc_max_block_size() fuggvennyel novelheto.
+debugmalloc: malloc @ C:\Users\marcs\OneDrive\Dokumentumok\Egyetem\1. félév\Programozás alapjai 1\NHZ\Bad Ice Cream 4\map.c:19: a blokk merete tul nagy, 20 bajt; debugmalloc_max_block_size() fuggvennyel novelheto.
